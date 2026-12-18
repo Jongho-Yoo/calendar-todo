@@ -1,0 +1,9 @@
+{
+  "name": "calendar-todo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file=.env --experimental-strip-types app.js",
+    "check": "node check/check.mjs"
+  }
+}
